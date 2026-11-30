@@ -1,158 +1,158 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "grid": [
     [
-      "M",
       "H",
-      "O",
-      "R",
-      "C",
-      "H",
-      "I",
+      "P",
       "D",
-      "Q",
-      "Z"
-    ],
-    [
-      "Q",
-      "E",
       "S",
-      "D",
-      "B",
-      "G",
-      "D",
-      "T",
-      "B",
-      "W"
-    ],
-    [
-      "Y",
-      "Y",
-      "T",
-      "P",
-      "D",
       "E",
-      "P",
       "X",
-      "V",
-      "I"
+      "K",
+      "G",
+      "R",
+      "S"
     ],
     [
+      "K",
+      "A",
+      "X",
+      "P",
+      "A",
+      "P",
+      "C",
+      "L",
+      "J",
+      "F"
+    ],
+    [
+      "B",
+      "S",
+      "R",
+      "A",
+      "G",
+      "L",
+      "I",
+      "A",
+      "S",
+      "O"
+    ],
+    [
+      "X",
       "I",
       "H",
-      "X",
-      "E",
-      "A",
-      "B",
-      "U",
-      "T",
-      "E",
-      "N"
-    ],
-    [
-      "Z",
-      "I",
-      "Z",
-      "N",
-      "O",
       "R",
       "L",
+      "E",
+      "Z",
       "C",
-      "V",
-      "T"
+      "F",
+      "C"
     ],
     [
       "E",
-      "D",
-      "J",
-      "R",
-      "O",
-      "R",
-      "R",
       "I",
       "B",
+      "R",
+      "E",
+      "Y",
+      "A",
+      "I",
+      "O",
       "E"
     ],
     [
-      "P",
-      "P",
-      "H",
+      "D",
+      "L",
+      "Y",
       "O",
+      "D",
+      "K",
       "R",
-      "I",
-      "Z",
-      "O",
-      "N",
-      "R"
+      "E",
+      "R",
+      "A"
     ],
     [
-      "H",
-      "U",
-      "K",
-      "H",
-      "D",
-      "G",
-      "D",
-      "J",
+      "Q",
+      "M",
+      "C",
       "W",
+      "A",
+      "G",
+      "T",
+      "R",
+      "E",
       "N"
     ],
     [
-      "Y",
-      "B",
-      "H",
-      "Q",
-      "S",
-      "U",
-      "N",
-      "S",
+      "M",
+      "M",
       "E",
-      "T"
+      "T",
+      "E",
+      "O",
+      "R",
+      "D",
+      "S",
+      "Q"
     ],
     [
       "R",
+      "I",
+      "S",
+      "L",
+      "A",
+      "N",
       "D",
-      "F",
+      "U",
+      "T",
+      "I"
+    ],
+    [
+      "G",
+      "W",
+      "A",
+      "L",
+      "R",
+      "U",
+      "S",
+      "M",
       "N",
-      "X",
-      "E",
-      "N",
-      "O",
-      "N",
-      "D"
+      "U"
     ]
   ],
   "solutionPlacements": [
     {
-      "word": "HORIZON",
+      "word": "GLACIER",
       "path": [
         {
-          "row": 6,
-          "col": 2
+          "row": 0,
+          "col": 7
         },
         {
-          "row": 6,
-          "col": 3
+          "row": 1,
+          "col": 7
         },
         {
-          "row": 6,
-          "col": 4
+          "row": 2,
+          "col": 7
         },
         {
-          "row": 6,
-          "col": 5
+          "row": 3,
+          "col": 7
         },
         {
-          "row": 6,
-          "col": 6
+          "row": 4,
+          "col": 7
         },
         {
-          "row": 6,
+          "row": 5,
           "col": 7
         },
         {
           "row": 6,
-          "col": 8
+          "col": 7
         }
       ]
     },
@@ -160,8 +160,12 @@
       "word": "SPARROW",
       "path": [
         {
+          "row": 0,
+          "col": 3
+        },
+        {
           "row": 1,
-          "col": 2
+          "col": 3
         },
         {
           "row": 2,
@@ -169,52 +173,106 @@
         },
         {
           "row": 3,
-          "col": 4
+          "col": 3
         },
         {
           "row": 4,
-          "col": 5
+          "col": 3
         },
         {
           "row": 5,
-          "col": 6
+          "col": 3
         },
         {
           "row": 6,
-          "col": 7
+          "col": 3
+        }
+      ]
+    },
+    {
+      "word": "FOREST",
+      "path": [
+        {
+          "row": 3,
+          "col": 8
+        },
+        {
+          "row": 4,
+          "col": 8
+        },
+        {
+          "row": 5,
+          "col": 8
+        },
+        {
+          "row": 6,
+          "col": 8
         },
         {
           "row": 7,
+          "col": 8
+        },
+        {
+          "row": 8,
           "col": 8
         }
       ]
     },
     {
-      "word": "ORCHID",
+      "word": "WALRUS",
       "path": [
         {
-          "row": 0,
+          "row": 9,
+          "col": 1
+        },
+        {
+          "row": 9,
           "col": 2
         },
         {
-          "row": 0,
+          "row": 9,
           "col": 3
         },
         {
-          "row": 0,
+          "row": 9,
           "col": 4
         },
         {
-          "row": 0,
+          "row": 9,
           "col": 5
         },
         {
-          "row": 0,
+          "row": 9,
           "col": 6
+        }
+      ]
+    },
+    {
+      "word": "ISLAND",
+      "path": [
+        {
+          "row": 8,
+          "col": 1
         },
         {
-          "row": 0,
-          "col": 7
+          "row": 8,
+          "col": 2
+        },
+        {
+          "row": 8,
+          "col": 3
+        },
+        {
+          "row": 8,
+          "col": 4
+        },
+        {
+          "row": 8,
+          "col": 5
+        },
+        {
+          "row": 8,
+          "col": 6
         }
       ]
     },
@@ -222,38 +280,59 @@
       "word": "METEOR",
       "path": [
         {
-          "row": 0,
-          "col": 0
-        },
-        {
-          "row": 1,
+          "row": 7,
           "col": 1
         },
         {
-          "row": 2,
+          "row": 7,
           "col": 2
         },
         {
-          "row": 3,
+          "row": 7,
           "col": 3
         },
         {
-          "row": 4,
+          "row": 7,
           "col": 4
         },
         {
-          "row": 5,
+          "row": 7,
           "col": 5
+        },
+        {
+          "row": 7,
+          "col": 6
         }
       ]
     },
     {
-      "word": "WINTER",
+      "word": "EAGLE",
       "path": [
         {
-          "row": 1,
-          "col": 9
+          "row": 0,
+          "col": 4
         },
+        {
+          "row": 1,
+          "col": 4
+        },
+        {
+          "row": 2,
+          "col": 4
+        },
+        {
+          "row": 3,
+          "col": 4
+        },
+        {
+          "row": 4,
+          "col": 4
+        }
+      ]
+    },
+    {
+      "word": "OCEAN",
+      "path": [
         {
           "row": 2,
           "col": 9
@@ -273,101 +352,18 @@
         {
           "row": 6,
           "col": 9
-        }
-      ]
-    },
-    {
-      "word": "ZEPHYR",
-      "path": [
-        {
-          "row": 4,
-          "col": 0
-        },
-        {
-          "row": 5,
-          "col": 0
-        },
-        {
-          "row": 6,
-          "col": 0
-        },
-        {
-          "row": 7,
-          "col": 0
-        },
-        {
-          "row": 8,
-          "col": 0
-        },
-        {
-          "row": 9,
-          "col": 0
-        }
-      ]
-    },
-    {
-      "word": "SUNSET",
-      "path": [
-        {
-          "row": 8,
-          "col": 4
-        },
-        {
-          "row": 8,
-          "col": 5
-        },
-        {
-          "row": 8,
-          "col": 6
-        },
-        {
-          "row": 8,
-          "col": 7
-        },
-        {
-          "row": 8,
-          "col": 8
-        },
-        {
-          "row": 8,
-          "col": 9
-        }
-      ]
-    },
-    {
-      "word": "XENON",
-      "path": [
-        {
-          "row": 9,
-          "col": 4
-        },
-        {
-          "row": 9,
-          "col": 5
-        },
-        {
-          "row": 9,
-          "col": 6
-        },
-        {
-          "row": 9,
-          "col": 7
-        },
-        {
-          "row": 9,
-          "col": 8
         }
       ]
     }
   ],
   "words": [
-    "HORIZON",
+    "GLACIER",
     "SPARROW",
-    "ORCHID",
+    "FOREST",
+    "WALRUS",
+    "ISLAND",
     "METEOR",
-    "WINTER",
-    "ZEPHYR",
-    "SUNSET",
-    "XENON"
+    "EAGLE",
+    "OCEAN"
   ]
 }
