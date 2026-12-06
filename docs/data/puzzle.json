@@ -1,133 +1,166 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "grid": [
     [
-      "A",
-      "N",
-      "V",
-      "R",
-      "T",
+      "F",
+      "Y",
+      "K",
       "I",
-      "G",
+      "T",
+      "T",
       "E",
-      "R",
-      "W"
+      "N",
+      "T",
+      "T"
     ],
     [
-      "M",
-      "J",
-      "O",
-      "F",
-      "V",
+      "X",
       "S",
-      "A",
-      "R",
-      "K",
+      "I",
+      "C",
+      "D",
+      "I",
+      "G",
+      "L",
+      "O",
       "O"
     ],
     [
-      "M",
-      "U",
-      "L",
-      "O",
-      "C",
-      "Q",
-      "D",
-      "P",
-      "K",
-      "R"
-    ],
-    [
-      "N",
-      "N",
-      "R",
-      "A",
-      "D",
-      "T",
-      "I",
-      "I",
-      "Y",
-      "C"
-    ],
-    [
-      "Z",
-      "G",
-      "Y",
-      "C",
-      "N",
-      "L",
-      "Q",
-      "J",
-      "N",
-      "H"
-    ],
-    [
-      "B",
-      "L",
-      "L",
       "V",
-      "H",
-      "T",
+      "A",
+      "N",
       "E",
-      "R",
-      "D",
-      "I"
-    ],
-    [
-      "O",
-      "E",
-      "F",
-      "Z",
-      "J",
-      "I",
-      "E",
-      "B",
       "C",
-      "D"
+      "T",
+      "A",
+      "R",
+      "C",
+      "L"
     ],
     [
-      "M",
-      "E",
-      "T",
-      "E",
+      "J",
       "O",
+      "S",
+      "P",
+      "A",
       "R",
-      "N",
       "R",
-      "H",
-      "P"
+      "O",
+      "W",
+      "O"
     ],
     [
-      "T",
-      "U",
-      "M",
-      "E",
+      "S",
+      "P",
       "L",
-      "O",
+      "F",
+      "J",
+      "Q",
       "D",
-      "Y",
-      "N",
+      "K",
+      "X",
       "Y"
     ],
     [
+      "S",
+      "M",
+      "U",
       "C",
-      "W",
+      "Z",
+      "E",
+      "P",
       "H",
-      "L",
-      "R",
-      "C",
-      "A",
+      "Y",
+      "R"
+    ],
+    [
+      "Y",
       "F",
       "B",
-      "F"
+      "E",
+      "A",
+      "C",
+      "H",
+      "P",
+      "W",
+      "E"
+    ],
+    [
+      "L",
+      "I",
+      "E",
+      "C",
+      "P",
+      "N",
+      "X",
+      "P",
+      "F",
+      "J"
+    ],
+    [
+      "J",
+      "Z",
+      "S",
+      "A",
+      "G",
+      "U",
+      "O",
+      "M",
+      "D",
+      "Y"
+    ],
+    [
+      "T",
+      "I",
+      "G",
+      "E",
+      "R",
+      "N",
+      "F",
+      "K",
+      "B",
+      "U"
     ]
   ],
   "solutionPlacements": [
     {
-      "word": "LANTERN",
+      "word": "VOLCANO",
       "path": [
         {
           "row": 2,
+          "col": 0
+        },
+        {
+          "row": 3,
+          "col": 1
+        },
+        {
+          "row": 4,
+          "col": 2
+        },
+        {
+          "row": 5,
+          "col": 3
+        },
+        {
+          "row": 6,
+          "col": 4
+        },
+        {
+          "row": 7,
+          "col": 5
+        },
+        {
+          "row": 8,
+          "col": 6
+        }
+      ]
+    },
+    {
+      "word": "SPARROW",
+      "path": [
+        {
+          "row": 3,
           "col": 2
         },
         {
@@ -135,198 +168,161 @@
           "col": 3
         },
         {
-          "row": 4,
+          "row": 3,
           "col": 4
         },
         {
-          "row": 5,
+          "row": 3,
           "col": 5
         },
         {
-          "row": 6,
+          "row": 3,
           "col": 6
         },
         {
-          "row": 7,
+          "row": 3,
           "col": 7
         },
         {
-          "row": 8,
+          "row": 3,
           "col": 8
         }
       ]
     },
     {
-      "word": "URCHIN",
+      "word": "ZEPHYR",
       "path": [
-        {
-          "row": 2,
-          "col": 1
-        },
-        {
-          "row": 3,
-          "col": 2
-        },
-        {
-          "row": 4,
-          "col": 3
-        },
         {
           "row": 5,
           "col": 4
         },
         {
-          "row": 6,
+          "row": 5,
           "col": 5
         },
         {
-          "row": 7,
+          "row": 5,
           "col": 6
+        },
+        {
+          "row": 5,
+          "col": 7
+        },
+        {
+          "row": 5,
+          "col": 8
+        },
+        {
+          "row": 5,
+          "col": 9
         }
       ]
     },
     {
-      "word": "METEOR",
-      "path": [
-        {
-          "row": 7,
-          "col": 0
-        },
-        {
-          "row": 7,
-          "col": 1
-        },
-        {
-          "row": 7,
-          "col": 2
-        },
-        {
-          "row": 7,
-          "col": 3
-        },
-        {
-          "row": 7,
-          "col": 4
-        },
-        {
-          "row": 7,
-          "col": 5
-        }
-      ]
-    },
-    {
-      "word": "NOODLE",
+      "word": "KITTEN",
       "path": [
         {
           "row": 0,
-          "col": 1
-        },
-        {
-          "row": 1,
           "col": 2
         },
         {
-          "row": 2,
+          "row": 0,
           "col": 3
         },
         {
-          "row": 3,
+          "row": 0,
           "col": 4
         },
         {
-          "row": 4,
+          "row": 0,
           "col": 5
         },
         {
-          "row": 5,
-          "col": 6
-        }
-      ]
-    },
-    {
-      "word": "MELODY",
-      "path": [
-        {
-          "row": 8,
-          "col": 2
-        },
-        {
-          "row": 8,
-          "col": 3
-        },
-        {
-          "row": 8,
-          "col": 4
-        },
-        {
-          "row": 8,
-          "col": 5
-        },
-        {
-          "row": 8,
+          "row": 0,
           "col": 6
         },
         {
-          "row": 8,
+          "row": 0,
           "col": 7
         }
       ]
     },
     {
-      "word": "ORCHID",
+      "word": "NECTAR",
       "path": [
         {
-          "row": 1,
-          "col": 9
+          "row": 2,
+          "col": 2
         },
         {
           "row": 2,
-          "col": 9
+          "col": 3
         },
         {
-          "row": 3,
-          "col": 9
+          "row": 2,
+          "col": 4
         },
         {
-          "row": 4,
-          "col": 9
+          "row": 2,
+          "col": 5
         },
         {
-          "row": 5,
-          "col": 9
+          "row": 2,
+          "col": 6
         },
         {
-          "row": 6,
-          "col": 9
+          "row": 2,
+          "col": 7
         }
       ]
     },
     {
-      "word": "JUNGLE",
+      "word": "BEACH",
       "path": [
         {
-          "row": 1,
-          "col": 1
-        },
-        {
-          "row": 2,
-          "col": 1
-        },
-        {
-          "row": 3,
-          "col": 1
-        },
-        {
-          "row": 4,
-          "col": 1
-        },
-        {
-          "row": 5,
-          "col": 1
+          "row": 6,
+          "col": 2
         },
         {
           "row": 6,
-          "col": 1
+          "col": 3
+        },
+        {
+          "row": 6,
+          "col": 4
+        },
+        {
+          "row": 6,
+          "col": 5
+        },
+        {
+          "row": 6,
+          "col": 6
+        }
+      ]
+    },
+    {
+      "word": "IGLOO",
+      "path": [
+        {
+          "row": 1,
+          "col": 5
+        },
+        {
+          "row": 1,
+          "col": 6
+        },
+        {
+          "row": 1,
+          "col": 7
+        },
+        {
+          "row": 1,
+          "col": 8
+        },
+        {
+          "row": 1,
+          "col": 9
         }
       ]
     },
@@ -334,36 +330,36 @@
       "word": "TIGER",
       "path": [
         {
-          "row": 0,
+          "row": 9,
+          "col": 0
+        },
+        {
+          "row": 9,
+          "col": 1
+        },
+        {
+          "row": 9,
+          "col": 2
+        },
+        {
+          "row": 9,
+          "col": 3
+        },
+        {
+          "row": 9,
           "col": 4
-        },
-        {
-          "row": 0,
-          "col": 5
-        },
-        {
-          "row": 0,
-          "col": 6
-        },
-        {
-          "row": 0,
-          "col": 7
-        },
-        {
-          "row": 0,
-          "col": 8
         }
       ]
     }
   ],
   "words": [
-    "LANTERN",
-    "URCHIN",
-    "METEOR",
-    "NOODLE",
-    "MELODY",
-    "ORCHID",
-    "JUNGLE",
+    "VOLCANO",
+    "SPARROW",
+    "ZEPHYR",
+    "KITTEN",
+    "NECTAR",
+    "BEACH",
+    "IGLOO",
     "TIGER"
   ]
 }
