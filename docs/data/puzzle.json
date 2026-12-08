@@ -1,361 +1,365 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "grid": [
     [
-      "Y",
-      "V",
-      "N",
-      "O",
-      "O",
-      "D",
-      "L",
-      "E",
-      "T",
-      "C"
-    ],
-    [
-      "L",
-      "G",
-      "N",
-      "E",
-      "G",
-      "Y",
-      "V",
-      "F",
-      "D",
-      "G"
-    ],
-    [
-      "X",
+      "K",
       "W",
       "O",
-      "C",
-      "E",
-      "A",
-      "N",
-      "X",
-      "F",
-      "C"
+      "W",
+      "W",
+      "U",
+      "B",
+      "P",
+      "D",
+      "V"
     ],
     [
-      "Z",
-      "N",
-      "L",
-      "Q",
-      "L",
-      "T",
-      "I",
-      "P",
+      "U",
+      "U",
+      "R",
+      "G",
       "A",
+      "D",
+      "F",
+      "Z",
+      "F",
+      "V"
+    ],
+    [
+      "O",
+      "H",
+      "C",
+      "L",
+      "G",
+      "A",
+      "R",
+      "D",
+      "E",
       "N"
     ],
     [
+      "U",
+      "O",
+      "H",
+      "H",
+      "O",
       "R",
       "I",
+      "Z",
+      "O",
+      "N"
+    ],
+    [
+      "K",
+      "P",
+      "I",
+      "M",
+      "W",
+      "U",
+      "M",
+      "T",
+      "P",
+      "Z"
+    ],
+    [
       "A",
+      "F",
+      "D",
+      "R",
       "I",
+      "V",
       "E",
-      "I",
-      "S",
-      "G",
-      "L",
+      "R",
+      "F",
       "D"
     ],
     [
-      "C",
       "Y",
-      "N",
-      "X",
       "M",
-      "G",
-      "U",
-      "B",
-      "C",
-      "Q"
-    ],
-    [
-      "M",
+      "E",
+      "T",
+      "E",
+      "O",
+      "R",
       "R",
       "T",
-      "I",
-      "O",
-      "E",
-      "N",
-      "I",
-      "O",
-      "T"
+      "O"
     ],
     [
-      "C",
-      "E",
-      "E",
-      "E",
-      "N",
+      "A",
+      "L",
+      "O",
+      "U",
       "R",
       "S",
-      "M",
+      "Q",
+      "B",
       "N",
-      "J"
+      "W"
     ],
     [
-      "F",
-      "S",
-      "R",
-      "I",
-      "Y",
+      "K",
+      "J",
+      "U",
+      "N",
+      "G",
       "L",
       "E",
-      "F",
-      "H",
-      "Q"
+      "Q",
+      "V",
+      "Z"
     ],
     [
+      "U",
+      "C",
+      "U",
       "W",
-      "I",
-      "N",
-      "T",
-      "E",
+      "A",
+      "L",
       "R",
-      "T",
-      "M",
-      "V",
-      "J"
+      "U",
+      "S",
+      "Q"
     ]
   ],
   "solutionPlacements": [
     {
-      "word": "LANTERN",
+      "word": "HORIZON",
       "path": [
         {
           "row": 3,
-          "col": 2
+          "col": 3
         },
         {
-          "row": 4,
-          "col": 2
+          "row": 3,
+          "col": 4
         },
         {
-          "row": 5,
-          "col": 2
+          "row": 3,
+          "col": 5
         },
         {
-          "row": 6,
-          "col": 2
+          "row": 3,
+          "col": 6
         },
         {
-          "row": 7,
-          "col": 2
+          "row": 3,
+          "col": 7
         },
         {
-          "row": 8,
-          "col": 2
+          "row": 3,
+          "col": 8
         },
         {
-          "row": 9,
-          "col": 2
+          "row": 3,
+          "col": 9
         }
       ]
     },
     {
-      "word": "FALCON",
+      "word": "WALRUS",
       "path": [
+        {
+          "row": 9,
+          "col": 3
+        },
+        {
+          "row": 9,
+          "col": 4
+        },
+        {
+          "row": 9,
+          "col": 5
+        },
+        {
+          "row": 9,
+          "col": 6
+        },
+        {
+          "row": 9,
+          "col": 7
+        },
+        {
+          "row": 9,
+          "col": 8
+        }
+      ]
+    },
+    {
+      "word": "GARDEN",
+      "path": [
+        {
+          "row": 2,
+          "col": 4
+        },
+        {
+          "row": 2,
+          "col": 5
+        },
+        {
+          "row": 2,
+          "col": 6
+        },
+        {
+          "row": 2,
+          "col": 7
+        },
         {
           "row": 2,
           "col": 8
         },
         {
-          "row": 3,
-          "col": 8
-        },
-        {
-          "row": 4,
-          "col": 8
-        },
-        {
-          "row": 5,
-          "col": 8
-        },
-        {
-          "row": 6,
-          "col": 8
-        },
-        {
-          "row": 7,
-          "col": 8
+          "row": 2,
+          "col": 9
         }
       ]
     },
     {
-      "word": "SUNSET",
-      "path": [
-        {
-          "row": 4,
-          "col": 6
-        },
-        {
-          "row": 5,
-          "col": 6
-        },
-        {
-          "row": 6,
-          "col": 6
-        },
-        {
-          "row": 7,
-          "col": 6
-        },
-        {
-          "row": 8,
-          "col": 6
-        },
-        {
-          "row": 9,
-          "col": 6
-        }
-      ]
-    },
-    {
-      "word": "NOODLE",
+      "word": "ORCHID",
       "path": [
         {
           "row": 0,
           "col": 2
         },
         {
-          "row": 0,
+          "row": 1,
+          "col": 2
+        },
+        {
+          "row": 2,
+          "col": 2
+        },
+        {
+          "row": 3,
+          "col": 2
+        },
+        {
+          "row": 4,
+          "col": 2
+        },
+        {
+          "row": 5,
+          "col": 2
+        }
+      ]
+    },
+    {
+      "word": "JUNGLE",
+      "path": [
+        {
+          "row": 8,
+          "col": 1
+        },
+        {
+          "row": 8,
+          "col": 2
+        },
+        {
+          "row": 8,
           "col": 3
         },
         {
-          "row": 0,
+          "row": 8,
           "col": 4
         },
         {
-          "row": 0,
+          "row": 8,
           "col": 5
         },
         {
-          "row": 0,
+          "row": 8,
+          "col": 6
+        }
+      ]
+    },
+    {
+      "word": "METEOR",
+      "path": [
+        {
+          "row": 6,
+          "col": 1
+        },
+        {
+          "row": 6,
+          "col": 2
+        },
+        {
+          "row": 6,
+          "col": 3
+        },
+        {
+          "row": 6,
+          "col": 4
+        },
+        {
+          "row": 6,
+          "col": 5
+        },
+        {
+          "row": 6,
+          "col": 6
+        }
+      ]
+    },
+    {
+      "word": "RIVER",
+      "path": [
+        {
+          "row": 5,
+          "col": 3
+        },
+        {
+          "row": 5,
+          "col": 4
+        },
+        {
+          "row": 5,
+          "col": 5
+        },
+        {
+          "row": 5,
           "col": 6
         },
         {
-          "row": 0,
+          "row": 5,
           "col": 7
         }
       ]
     },
     {
-      "word": "WINTER",
+      "word": "KAYAK",
       "path": [
         {
-          "row": 9,
+          "row": 4,
           "col": 0
         },
         {
-          "row": 9,
-          "col": 1
-        },
-        {
-          "row": 9,
-          "col": 2
-        },
-        {
-          "row": 9,
-          "col": 3
-        },
-        {
-          "row": 9,
-          "col": 4
-        },
-        {
-          "row": 9,
-          "col": 5
-        }
-      ]
-    },
-    {
-      "word": "LEMON",
-      "path": [
-        {
-          "row": 3,
-          "col": 4
-        },
-        {
-          "row": 4,
-          "col": 4
-        },
-        {
           "row": 5,
-          "col": 4
+          "col": 0
         },
         {
           "row": 6,
-          "col": 4
+          "col": 0
         },
         {
           "row": 7,
-          "col": 4
-        }
-      ]
-    },
-    {
-      "word": "OCEAN",
-      "path": [
-        {
-          "row": 2,
-          "col": 2
+          "col": 0
         },
         {
-          "row": 2,
-          "col": 3
-        },
-        {
-          "row": 2,
-          "col": 4
-        },
-        {
-          "row": 2,
-          "col": 5
-        },
-        {
-          "row": 2,
-          "col": 6
-        }
-      ]
-    },
-    {
-      "word": "TIGER",
-      "path": [
-        {
-          "row": 3,
-          "col": 5
-        },
-        {
-          "row": 4,
-          "col": 5
-        },
-        {
-          "row": 5,
-          "col": 5
-        },
-        {
-          "row": 6,
-          "col": 5
-        },
-        {
-          "row": 7,
-          "col": 5
+          "row": 8,
+          "col": 0
         }
       ]
     }
   ],
   "words": [
-    "LANTERN",
-    "FALCON",
-    "SUNSET",
-    "NOODLE",
-    "WINTER",
-    "LEMON",
-    "OCEAN",
-    "TIGER"
+    "HORIZON",
+    "WALRUS",
+    "GARDEN",
+    "ORCHID",
+    "JUNGLE",
+    "METEOR",
+    "RIVER",
+    "KAYAK"
   ]
 }
