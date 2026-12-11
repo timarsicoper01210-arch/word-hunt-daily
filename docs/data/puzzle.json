@@ -1,163 +1,159 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "grid": [
     [
-      "T",
       "R",
-      "O",
-      "C",
-      "K",
+      "F",
+      "V",
+      "A",
+      "A",
+      "P",
+      "P",
+      "L",
       "E",
-      "T",
-      "Q",
-      "K",
-      "O"
-    ],
-    [
-      "U",
-      "M",
-      "K",
-      "E",
-      "Z",
-      "O",
-      "N",
-      "U",
-      "W",
-      "J"
+      "L"
     ],
     [
       "L",
-      "X",
+      "A",
+      "Z",
       "E",
-      "N",
-      "O",
+      "X",
+      "U",
+      "P",
       "N",
       "Y",
-      "I",
-      "J",
-      "G"
+      "Q"
     ],
     [
       "J",
-      "R",
-      "I",
-      "H",
+      "L",
+      "Y",
+      "M",
+      "L",
+      "N",
+      "Y",
+      "X",
+      "P",
+      "U"
+    ],
+    [
+      "U",
+      "C",
+      "Q",
       "E",
-      "G",
-      "R",
+      "H",
       "V",
       "E",
+      "D",
+      "U",
       "A"
     ],
     [
-      "U",
-      "I",
-      "O",
-      "G",
-      "N",
-      "K",
-      "X",
-      "E",
-      "K",
-      "K"
-    ],
-    [
-      "N",
-      "Z",
-      "O",
+      "D",
       "O",
       "T",
-      "H",
-      "V",
-      "R",
-      "Q",
-      "K"
-    ],
-    [
-      "G",
-      "S",
-      "G",
-      "L",
-      "A",
-      "C",
       "I",
+      "L",
+      "Z",
       "E",
-      "R",
-      "P"
+      "J",
+      "Z",
+      "R"
     ],
     [
+      "V",
+      "N",
       "L",
-      "J",
-      "B",
-      "W",
-      "F",
-      "O",
-      "R",
-      "E",
+      "Y",
       "S",
+      "L",
+      "C",
+      "T",
+      "Z",
       "T"
     ],
     [
-      "E",
-      "S",
-      "Y",
-      "T",
-      "N",
-      "O",
-      "O",
-      "D",
       "L",
-      "E"
+      "B",
+      "G",
+      "O",
+      "I",
+      "L",
+      "O",
+      "B",
+      "L",
+      "Z"
     ],
     [
-      "G",
-      "A",
-      "R",
-      "D",
-      "E",
-      "N",
+      "Z",
+      "C",
+      "F",
       "M",
+      "B",
+      "F",
+      "A",
+      "W",
+      "E",
+      "V"
+    ],
+    [
+      "O",
+      "F",
+      "V",
+      "Y",
+      "H",
+      "B",
+      "R",
       "N",
-      "L",
+      "Z",
+      "Y"
+    ],
+    [
+      "J",
+      "A",
+      "C",
+      "K",
+      "E",
+      "T",
+      "O",
+      "N",
+      "D",
       "R"
     ]
   ],
   "solutionPlacements": [
     {
-      "word": "GLACIER",
+      "word": "QUARTZ",
       "path": [
         {
-          "row": 6,
-          "col": 2
+          "row": 1,
+          "col": 9
+        },
+        {
+          "row": 2,
+          "col": 9
+        },
+        {
+          "row": 3,
+          "col": 9
+        },
+        {
+          "row": 4,
+          "col": 9
+        },
+        {
+          "row": 5,
+          "col": 9
         },
         {
           "row": 6,
-          "col": 3
-        },
-        {
-          "row": 6,
-          "col": 4
-        },
-        {
-          "row": 6,
-          "col": 5
-        },
-        {
-          "row": 6,
-          "col": 6
-        },
-        {
-          "row": 6,
-          "col": 7
-        },
-        {
-          "row": 6,
-          "col": 8
+          "col": 9
         }
       ]
     },
     {
-      "word": "GARDEN",
+      "word": "JACKET",
       "path": [
         {
           "row": 9,
@@ -186,130 +182,47 @@
       ]
     },
     {
-      "word": "NOODLE",
-      "path": [
-        {
-          "row": 8,
-          "col": 4
-        },
-        {
-          "row": 8,
-          "col": 5
-        },
-        {
-          "row": 8,
-          "col": 6
-        },
-        {
-          "row": 8,
-          "col": 7
-        },
-        {
-          "row": 8,
-          "col": 8
-        },
-        {
-          "row": 8,
-          "col": 9
-        }
-      ]
-    },
-    {
-      "word": "ROCKET",
+      "word": "FALCON",
       "path": [
         {
           "row": 0,
           "col": 1
-        },
-        {
-          "row": 0,
-          "col": 2
-        },
-        {
-          "row": 0,
-          "col": 3
-        },
-        {
-          "row": 0,
-          "col": 4
-        },
-        {
-          "row": 0,
-          "col": 5
-        },
-        {
-          "row": 0,
-          "col": 6
-        }
-      ]
-    },
-    {
-      "word": "QUIVER",
-      "path": [
-        {
-          "row": 0,
-          "col": 7
         },
         {
           "row": 1,
-          "col": 7
+          "col": 1
         },
         {
           "row": 2,
-          "col": 7
+          "col": 1
         },
         {
           "row": 3,
-          "col": 7
+          "col": 1
         },
         {
           "row": 4,
-          "col": 7
+          "col": 1
         },
         {
           "row": 5,
-          "col": 7
+          "col": 1
         }
       ]
     },
     {
-      "word": "JUNGLE",
+      "word": "ISLAND",
       "path": [
         {
-          "row": 3,
-          "col": 0
-        },
-        {
           "row": 4,
-          "col": 0
+          "col": 3
         },
         {
           "row": 5,
-          "col": 0
-        },
-        {
-          "row": 6,
-          "col": 0
-        },
-        {
-          "row": 7,
-          "col": 0
-        },
-        {
-          "row": 8,
-          "col": 0
-        }
-      ]
-    },
-    {
-      "word": "FOREST",
-      "path": [
-        {
-          "row": 7,
           "col": 4
         },
         {
-          "row": 7,
+          "row": 6,
           "col": 5
         },
         {
@@ -317,32 +230,24 @@
           "col": 6
         },
         {
-          "row": 7,
+          "row": 8,
           "col": 7
         },
         {
-          "row": 7,
+          "row": 9,
           "col": 8
-        },
-        {
-          "row": 7,
-          "col": 9
         }
       ]
     },
     {
-      "word": "XENON",
+      "word": "VELVET",
       "path": [
         {
-          "row": 2,
-          "col": 1
-        },
-        {
-          "row": 2,
+          "row": 0,
           "col": 2
         },
         {
-          "row": 2,
+          "row": 1,
           "col": 3
         },
         {
@@ -350,20 +255,111 @@
           "col": 4
         },
         {
-          "row": 2,
+          "row": 3,
           "col": 5
+        },
+        {
+          "row": 4,
+          "col": 6
+        },
+        {
+          "row": 5,
+          "col": 7
+        }
+      ]
+    },
+    {
+      "word": "PUZZLE",
+      "path": [
+        {
+          "row": 2,
+          "col": 8
+        },
+        {
+          "row": 3,
+          "col": 8
+        },
+        {
+          "row": 4,
+          "col": 8
+        },
+        {
+          "row": 5,
+          "col": 8
+        },
+        {
+          "row": 6,
+          "col": 8
+        },
+        {
+          "row": 7,
+          "col": 8
+        }
+      ]
+    },
+    {
+      "word": "YELLOW",
+      "path": [
+        {
+          "row": 2,
+          "col": 2
+        },
+        {
+          "row": 3,
+          "col": 3
+        },
+        {
+          "row": 4,
+          "col": 4
+        },
+        {
+          "row": 5,
+          "col": 5
+        },
+        {
+          "row": 6,
+          "col": 6
+        },
+        {
+          "row": 7,
+          "col": 7
+        }
+      ]
+    },
+    {
+      "word": "APPLE",
+      "path": [
+        {
+          "row": 0,
+          "col": 4
+        },
+        {
+          "row": 0,
+          "col": 5
+        },
+        {
+          "row": 0,
+          "col": 6
+        },
+        {
+          "row": 0,
+          "col": 7
+        },
+        {
+          "row": 0,
+          "col": 8
         }
       ]
     }
   ],
   "words": [
-    "GLACIER",
-    "GARDEN",
-    "NOODLE",
-    "ROCKET",
-    "QUIVER",
-    "JUNGLE",
-    "FOREST",
-    "XENON"
+    "QUARTZ",
+    "JACKET",
+    "FALCON",
+    "ISLAND",
+    "VELVET",
+    "PUZZLE",
+    "YELLOW",
+    "APPLE"
   ]
 }
