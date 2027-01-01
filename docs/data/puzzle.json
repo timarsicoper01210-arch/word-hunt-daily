@@ -1,365 +1,349 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "grid": [
     [
-      "E",
-      "A",
-      "G",
-      "L",
-      "E",
-      "T",
-      "B",
+      "I",
       "Q",
-      "K",
-      "L"
-    ],
-    [
-      "J",
-      "U",
-      "S",
-      "O",
-      "H",
-      "G",
-      "W",
-      "J",
+      "T",
       "Q",
-      "E"
-    ],
-    [
       "U",
-      "M",
-      "B",
-      "R",
-      "E",
-      "L",
-      "L",
       "A",
-      "U",
-      "M"
-    ],
-    [
-      "S",
-      "W",
-      "C",
-      "F",
-      "N",
-      "U",
-      "E",
-      "Y",
-      "A",
-      "O"
-    ],
-    [
-      "N",
-      "I",
-      "K",
-      "O",
-      "G",
-      "I",
-      "U",
-      "O",
       "R",
-      "N"
-    ],
-    [
-      "B",
-      "N",
       "T",
-      "R",
-      "I",
-      "S",
-      "N",
-      "G",
-      "T",
-      "K"
-    ],
-    [
-      "R",
-      "S",
-      "R",
-      "E",
-      "N",
-      "T",
-      "G",
-      "U",
       "Z",
-      "I"
+      "B"
     ],
     [
-      "A",
-      "P",
+      "G",
       "O",
-      "S",
-      "E",
-      "B",
+      "O",
+      "P",
+      "T",
+      "G",
+      "H",
+      "T",
+      "V",
+      "Q"
+    ],
+    [
+      "L",
+      "O",
+      "I",
+      "K",
+      "N",
+      "L",
+      "O",
+      "W",
+      "X",
+      "R"
+    ],
+    [
+      "O",
+      "C",
+      "L",
+      "I",
+      "Y",
       "V",
       "R",
-      "U",
-      "I"
+      "V",
+      "E",
+      "W"
     ],
     [
-      "J",
+      "O",
       "C",
-      "D",
+      "K",
       "T",
-      "B",
-      "I",
+      "O",
+      "C",
+      "E",
+      "A",
       "N",
+      "A"
+    ],
+    [
+      "R",
+      "O",
+      "E",
       "T",
-      "P",
+      "J",
+      "L",
+      "Z",
+      "G",
+      "O",
       "S"
     ],
     [
-      "W",
-      "T",
-      "A",
       "I",
-      "Z",
+      "J",
+      "V",
       "E",
-      "B",
-      "R",
+      "U",
       "A",
-      "X"
+      "Q",
+      "V",
+      "N",
+      "P"
+    ],
+    [
+      "V",
+      "D",
+      "A",
+      "N",
+      "C",
+      "E",
+      "V",
+      "C",
+      "P",
+      "U"
+    ],
+    [
+      "E",
+      "H",
+      "A",
+      "R",
+      "B",
+      "O",
+      "R",
+      "U",
+      "S",
+      "Q"
+    ],
+    [
+      "R",
+      "N",
+      "F",
+      "N",
+      "H",
+      "M",
+      "Y",
+      "E",
+      "Q",
+      "Y"
     ]
   ],
   "solutionPlacements": [
     {
-      "word": "UMBRELLA",
-      "path": [
-        {
-          "row": 2,
-          "col": 0
-        },
-        {
-          "row": 2,
-          "col": 1
-        },
-        {
-          "row": 2,
-          "col": 2
-        },
-        {
-          "row": 2,
-          "col": 3
-        },
-        {
-          "row": 2,
-          "col": 4
-        },
-        {
-          "row": 2,
-          "col": 5
-        },
-        {
-          "row": 2,
-          "col": 6
-        },
-        {
-          "row": 2,
-          "col": 7
-        }
-      ]
-    },
-    {
-      "word": "YOGURT",
-      "path": [
-        {
-          "row": 3,
-          "col": 7
-        },
-        {
-          "row": 4,
-          "col": 7
-        },
-        {
-          "row": 5,
-          "col": 7
-        },
-        {
-          "row": 6,
-          "col": 7
-        },
-        {
-          "row": 7,
-          "col": 7
-        },
-        {
-          "row": 8,
-          "col": 7
-        }
-      ]
-    },
-    {
       "word": "QUARTZ",
       "path": [
         {
-          "row": 1,
-          "col": 8
+          "row": 0,
+          "col": 3
         },
         {
-          "row": 2,
-          "col": 8
+          "row": 0,
+          "col": 4
         },
         {
-          "row": 3,
-          "col": 8
+          "row": 0,
+          "col": 5
         },
         {
-          "row": 4,
-          "col": 8
+          "row": 0,
+          "col": 6
         },
         {
-          "row": 5,
-          "col": 8
+          "row": 0,
+          "col": 7
         },
         {
-          "row": 6,
+          "row": 0,
           "col": 8
         }
       ]
     },
     {
-      "word": "FOREST",
+      "word": "HARBOR",
       "path": [
         {
-          "row": 3,
-          "col": 3
+          "row": 8,
+          "col": 1
         },
         {
-          "row": 4,
-          "col": 3
-        },
-        {
-          "row": 5,
-          "col": 3
-        },
-        {
-          "row": 6,
-          "col": 3
-        },
-        {
-          "row": 7,
-          "col": 3
+          "row": 8,
+          "col": 2
         },
         {
           "row": 8,
           "col": 3
-        }
-      ]
-    },
-    {
-      "word": "ENGINE",
-      "path": [
+        },
         {
-          "row": 2,
+          "row": 8,
           "col": 4
         },
         {
-          "row": 3,
-          "col": 4
-        },
-        {
-          "row": 4,
-          "col": 4
-        },
-        {
-          "row": 5,
-          "col": 4
-        },
-        {
-          "row": 6,
-          "col": 4
-        },
-        {
-          "row": 7,
-          "col": 4
-        }
-      ]
-    },
-    {
-      "word": "ZEBRA",
-      "path": [
-        {
-          "row": 9,
-          "col": 4
-        },
-        {
-          "row": 9,
+          "row": 8,
           "col": 5
         },
         {
-          "row": 9,
+          "row": 8,
           "col": 6
+        }
+      ]
+    },
+    {
+      "word": "KITTEN",
+      "path": [
+        {
+          "row": 2,
+          "col": 3
         },
         {
-          "row": 9,
-          "col": 7
+          "row": 3,
+          "col": 3
         },
         {
-          "row": 9,
+          "row": 4,
+          "col": 3
+        },
+        {
+          "row": 5,
+          "col": 3
+        },
+        {
+          "row": 6,
+          "col": 3
+        },
+        {
+          "row": 7,
+          "col": 3
+        }
+      ]
+    },
+    {
+      "word": "XENON",
+      "path": [
+        {
+          "row": 2,
+          "col": 8
+        },
+        {
+          "row": 3,
+          "col": 8
+        },
+        {
+          "row": 4,
+          "col": 8
+        },
+        {
+          "row": 5,
+          "col": 8
+        },
+        {
+          "row": 6,
           "col": 8
         }
       ]
     },
     {
-      "word": "EAGLE",
+      "word": "OCEAN",
+      "path": [
+        {
+          "row": 4,
+          "col": 4
+        },
+        {
+          "row": 4,
+          "col": 5
+        },
+        {
+          "row": 4,
+          "col": 6
+        },
+        {
+          "row": 4,
+          "col": 7
+        },
+        {
+          "row": 4,
+          "col": 8
+        }
+      ]
+    },
+    {
+      "word": "IGLOO",
       "path": [
         {
           "row": 0,
           "col": 0
         },
         {
-          "row": 0,
-          "col": 1
+          "row": 1,
+          "col": 0
         },
         {
-          "row": 0,
-          "col": 2
+          "row": 2,
+          "col": 0
         },
         {
-          "row": 0,
-          "col": 3
+          "row": 3,
+          "col": 0
         },
         {
-          "row": 0,
-          "col": 4
+          "row": 4,
+          "col": 0
         }
       ]
     },
     {
-      "word": "LEMON",
+      "word": "DANCE",
       "path": [
         {
-          "row": 0,
-          "col": 9
+          "row": 7,
+          "col": 1
         },
         {
-          "row": 1,
-          "col": 9
+          "row": 7,
+          "col": 2
         },
         {
-          "row": 2,
-          "col": 9
+          "row": 7,
+          "col": 3
         },
         {
-          "row": 3,
-          "col": 9
+          "row": 7,
+          "col": 4
         },
         {
-          "row": 4,
-          "col": 9
+          "row": 7,
+          "col": 5
+        }
+      ]
+    },
+    {
+      "word": "RIVER",
+      "path": [
+        {
+          "row": 5,
+          "col": 0
+        },
+        {
+          "row": 6,
+          "col": 0
+        },
+        {
+          "row": 7,
+          "col": 0
+        },
+        {
+          "row": 8,
+          "col": 0
+        },
+        {
+          "row": 9,
+          "col": 0
         }
       ]
     }
   ],
   "words": [
-    "UMBRELLA",
-    "YOGURT",
     "QUARTZ",
-    "FOREST",
-    "ENGINE",
-    "ZEBRA",
-    "EAGLE",
-    "LEMON"
+    "HARBOR",
+    "KITTEN",
+    "XENON",
+    "OCEAN",
+    "IGLOO",
+    "DANCE",
+    "RIVER"
   ]
 }
